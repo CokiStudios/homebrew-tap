@@ -1,14 +1,14 @@
 class SmiledevAlpha < Formula
-  desc "Alpha! 1.1A (Super Experimental) package manager for Looping v1.1 (Arch 3.0A)"
+  desc "Alpha! 1.1.5A (Super Experimental) package manager for Looping (Arch 3.1A)"
   homepage "https://cokistudios.github.io"
-  version "1.1A"
+  version "1.1.5A"
   version_scheme 1
   license "MIT"
 
   url "https://repo.cokistudios.com/engine/looping-v1.1A-darwin-universal.tar.gz"
   mirror "https://github.com/CokiStudios/engine/releases/download/v1.1/looping-v1.1A-darwin-universal.tar.gz"
   mirror "https://github.com/CokiStudios/cokistudios.github.io/releases/download/v1.1/looping-v1.1A-darwin-universal.tar.gz"
-  sha256 "6494f61686a699aab2715b3ed9cca3778a7dd5cd35ab4859d5fbf7f4d2193b7d"
+  sha256 "9804439d691c82ed184f9e3d66ff6c500e645eccc0e4f55b731288f99d2d6a6c"
 
   def install
     libexec.install "smiledev"
@@ -16,6 +16,6 @@ class SmiledevAlpha < Formula
   end
 
   test do
-    assert_match "v1.1A", shell_output("#{bin}/smiledev-alpha version")
+    assert_match "1.1.5A", shell_output("#{bin}/smiledev-alpha version")
   end
 end
