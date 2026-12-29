@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Official Homebrew Tap for **Coki Studios** and **Loop OS** (`Looping 1.1.5` • `Alpha! 1.1.5A` for `smiledev` • `Arch 3.1A`).
+Official Homebrew Tap for **Coki Studios** and **Loop OS** (`Looping 1.1.6` • `Alpha! 1.1.6A` for `smiledev` • `Arch 3.1A`).
 
 ## Installation
 
@@ -9,20 +9,20 @@ brew tap cokistudios/tap
 brew install looping smiledev
 ```
 
-### Install Alpha! 1.1.5A for smiledev (Super Experimental)
+### Install Alpha! 1.1.6A for smiledev (Super Experimental)
 
 ```bash
 brew install cokistudios/tap/smiledev-alpha
-# or switch an existing installation to Alpha! 1.1.5A:
+# or switch an existing installation to Alpha! 1.1.6A:
 smiledev upgrade --alpha
 ```
 
 ## Included Formulas & Runtimes
 
-- `looping` (`v1.1.5` / `Arch 3.1A`): Looping C++17 Native 2D/3D Engine, Metal 4, Persistent Terminal (`-i`) & Compiler
+- `looping` (`v1.1.6` / `Arch 3.1A`): Looping C++17 Native 2D/3D Engine, Metal 4, Persistent Terminal (`-i`) & Compiler
 - `ruuping`: High-performance Looping interop symlink
-- `smiledev` (`v1.1.5`): Official Universal Package Manager for Looping
-- `smiledev-alpha` (`Alpha! 1.1.5A`): Super Experimental channel build for `smiledev`
+- `smiledev` (`v1.1.6`): Official Universal Package Manager for Looping
+- `smiledev-alpha` (`Alpha! 1.1.6A`): Super Experimental channel build for `smiledev`
 
 ## License
 
