@@ -7,6 +7,9 @@ cask "looping" do
   desc "Dual hybrid high-performance 2D/3D engine and programming language (Prod v1.1.7 / Arch 3.1A)"
   homepage "https://engine.cokistudios.com"
 
+  # macOS closes the quarantined binary because it has no Developer ID; the formula works
+  disable! date: "2026-12-30", because: "does not open as a cask", replacement_formula: "cokistudios/tap/looping"
+
   binary "looping"
   binary "looping", target: "ruuping"
   binary "smiledev"

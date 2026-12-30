@@ -7,5 +7,8 @@ cask "smiledev" do
   desc "Official package manager for Looping v1.1.7 (Alpha! 1.1.7A channel supported) and Loop OS ecosystem"
   homepage "https://engine.cokistudios.com"
 
+  # macOS closes the quarantined binary because it has no Developer ID; the formula works
+  disable! date: "2026-12-30", because: "does not open as a cask", replacement_formula: "cokistudios/tap/smiledev"
+
   binary "smiledev"
 end
