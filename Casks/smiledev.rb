@@ -1,11 +1,11 @@
 cask "smiledev" do
-  version "1.1"
-  sha256 "6494f61686a699aab2715b3ed9cca3778a7dd5cd35ab4859d5fbf7f4d2193b7d"
+  version "1.1.7"
+  sha256 "8ee95e3a5578cb288dc992966bd66b00d406063110e0d18fcbf224a2ca34d02e"
 
-  url "https://repo.cokistudios.com/engine/looping-v1.1-darwin-universal.tar.gz"
+  url "https://engine.cokistudios.com/looping-v1.1-darwin-universal.tar.gz"
   name "Smiledev Package Manager"
-  desc "Official package manager for Looping v1.1 (Alpha! 1.1A channel supported) and Loop OS ecosystem"
-  homepage "https://cokistudios.github.io"
+  desc "Official package manager for Looping v1.1.7 (Alpha! 1.1.7A channel supported) and Loop OS ecosystem"
+  homepage "https://engine.cokistudios.com"
 
   binary "smiledev"
 end
