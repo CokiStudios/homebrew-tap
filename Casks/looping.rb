@@ -1,6 +1,6 @@
 cask "looping" do
-  version "1.1.8"
-  sha256 "17fd37443d8cc786905be95d94c3ff0e0927fd4d0a8651b4a27adc94a16fb58c"
+  version "1.1.9"
+  sha256 "053f2a97311f0b81072a0bdfc4bbe3ae89b42db2b69937957faf7df7347f8459"
 
   url "https://engine.cokistudios.com/looping-v1.1-darwin-universal.tar.gz"
   name "Looping Engine"
